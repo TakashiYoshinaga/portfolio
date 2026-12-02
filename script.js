@@ -37,6 +37,8 @@
       d: "Broadcasts point clouds over the internet and visualizes them on XR devices. Viewer apps for HoloLens, Nreal Light, Meta Quest and ARCore — available on GitHub.", tags: ["ar", "sensor"], next: "xyBUgFPRbb8" },
     { id: "xyBUgFPRbb8", t: "HoloTuberKit v2",
       d: "A major update to HoloTuberKit with better point cloud quality and LiDAR support. Stream from an iPhone or iPad (LiDAR on supported Pro models) and receive the point cloud on iPhone, iPad, Meta Quest and XREAL Air 2 Ultra.", tags: ["ar", "sensor"], hidden: true },
+    { id: "AiDwuAgSsY0", t: "AR Cat Teaser",
+      d: "Plays with cats using a laser pointer. Meta Quest's camera detects the pointer's dot and converts it to floor coordinates, where a virtual mouse appears — to the wearer, it looks like the cat is chasing the mouse.", tags: ["vr", "sensor"] },
     { id: "O7LS4NdFOfQ", t: "Live Scene Analyzer",
       d: "Uses AI to understand what the user is doing from a first-person Meta Quest video feed in near real time. Scenario Mode checks whether predefined tasks are complete; Description Mode describes actions such as typing, using a phone, or petting a cat.", tags: ["ai", "vr"] },
     { id: "ihf4EwHZ0Zc", t: "Spatial Search",
